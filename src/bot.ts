@@ -24,7 +24,7 @@ export async function checkTxt(pkg: string, github_username: string) {
 }
 
 function parsePackage(pkg: string) {
-  return getDomain(pkg.split('.').reverse().join('.'))
+  return getDomain(pkg.split('.').reverse().join('.').replaceAll("_", "-"))
 }
 
 function getPrefixLowercase(username: string) {
