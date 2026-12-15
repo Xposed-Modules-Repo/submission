@@ -143,8 +143,8 @@ async function run() {
         return
       }
 
-      // transfer
-      if (prefixTag === 'transfer') {
+      // transfer / removal
+      if (prefixTag === 'transfer' || prefixTag === 'removal') {
         const isExists = await isRepoExists(token, owner, repo)
         if (!isExists) {
           await closeSpam(token, owner, repo, issueNo)
