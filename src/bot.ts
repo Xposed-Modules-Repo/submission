@@ -62,9 +62,10 @@ export function recognizeTitle(title: string) {
       'transfer',
       'appeal',
       'issue',
-      'suggestion'
+      'suggestion',
+      'removal'
     ].indexOf(match[1]) !== -1) {
-      if (match[1] === 'submission' || match[1] === 'transfer' || match[1] === 'removal') {
+      if (match[1] === 'submission') {
         return {
           type: checkPackageName(match[2]) ? match[1] : 'invalid',
           title: match[2]
