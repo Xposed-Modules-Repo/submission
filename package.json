@@ -9,13 +9,13 @@
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
     "@octokit/plugin-retry": "^8.1.1",
-    "tldts": "^7.6.4"
+    "tldts": "^7.6.9"
   },
   "devDependencies": {
-    "@octokit/types": "^18.0.0",
-    "@types/node": "^26.6.11",
+    "@octokit/types": "^19.0.0",
+    "@types/node": "^26.6.12",
     "standard": "^17.1.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
   "packageManager": "pnpm@11.23.0"

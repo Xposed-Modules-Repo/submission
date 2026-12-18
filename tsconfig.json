@@ -2,7 +2,8 @@
   "compilerOptions": {
     "outDir": "dist",
     "rootDir": "src",
-    "target": "es2025"
+    "target": "es2025",
+    "types": ["node"],
   },
   "include": ["./src/**/*"]
 }
